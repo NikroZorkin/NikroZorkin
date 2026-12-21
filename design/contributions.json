@@ -1,37 +1,9 @@
 {
   "login": "NikroZorkin",
-  "fetchedAt": "2026-12-19T12:13:53.951Z",
+  "fetchedAt": "2026-12-21T05:43:54.055Z",
   "source": "GitHub contributionCalendar",
-  "total": 1381,
+  "total": 1373,
   "days": [
-    {
-      "date": "2025-12-14",
-      "count": 3
-    },
-    {
-      "date": "2025-12-15",
-      "count": 3
-    },
-    {
-      "date": "2025-12-16",
-      "count": 2
-    },
-    {
-      "date": "2025-12-17",
-      "count": 0
-    },
-    {
-      "date": "2025-12-18",
-      "count": 8
-    },
-    {
-      "date": "2025-12-19",
-      "count": 0
-    },
-    {
-      "date": "2025-12-20",
-      "count": 0
-    },
     {
       "date": "2025-12-21",
       "count": 0
@@ -1487,6 +1459,14 @@
     {
       "date": "2026-12-19",
       "count": 7
+    },
+    {
+      "date": "2026-12-20",
+      "count": 8
+    },
+    {
+      "date": "2026-12-21",
+      "count": 0
     }
   ]
 }
